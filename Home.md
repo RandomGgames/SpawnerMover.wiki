@@ -1,0 +1,2 @@
+### What does this data pack do?
+This data pack allows you to push spawner blocks when looking at it and holding an iron or diamond pickaxe enchanted with silk touch. Simply stand against the spawner on any side, look towards it, and hold the required item. To push up, get below the spawner, look up, and hold the required item. To push down, stand on top of the spawner, look down, and hold the required item.
